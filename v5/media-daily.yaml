@@ -1,0 +1,12 @@
+# Project Reality V5 — 日常大流量影音与杂项强制代理规则集（与干净 AI 落地隔离）
+# 托管路径建议：Alloy-Aurora/project-reality-v4-rules -> v5/media-daily.yaml
+# 仅包含域名规则，严禁写入任何 IP、UUID 或密钥。
+payload:
+  # 既有保留例外
+  - DOMAIN,in.appcenter.ms
+
+  # YouTube 等大流量视频域（优先拦截在 Google 规则之前，避免消耗干净 AI 落地流量）
+  - DOMAIN-SUFFIX,youtube.com
+  - DOMAIN-SUFFIX,youtu.be
+  - DOMAIN-SUFFIX,googlevideo.com
+  - DOMAIN-SUFFIX,ytimg.com
