@@ -1,0 +1,9 @@
+# Project Reality V5 — Anthropic (Claude) 专属域名规则集
+# 托管路径建议：Alloy-Aurora/project-reality-v4-rules -> v5/ai-anthropic.yaml
+# 仅包含域名规则，严禁写入任何 IP、UUID 或密钥。
+payload:
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  - DOMAIN-SUFFIX,servd-anthropic-website.b-cdn.net
